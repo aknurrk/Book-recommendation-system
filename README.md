@@ -25,9 +25,9 @@ Only **49.25% of readers** matched a rule. I would test LightGCN+ for readers wi
 
 Open the notebook with a Python 3 kernel in Jupyter and run all cells. The analysis uses only the Python standard library. GitHub also displays the saved outputs.
 
-- **Sections 1–4** cover rating density, the FP-tree implementation and rule strength. I checked the pattern counts against direct enumeration at four support thresholds.
-- **Sections 5–7** calculate ranking metrics, compare the models and check the denominators. The reported overall hit rate differs by 0.3 percentage points from a calculation that counts every unmatched reader as a miss.
-- **Sections 8–9** explore fallback scenarios and provide a paired bootstrap function for comparing models once predictions for individual readers are available.
+- **Sections 1-4** cover rating density, the FP-tree implementation and rule strength. I checked the pattern counts against direct enumeration at four support thresholds.
+- **Sections 5-7** calculate ranking metrics, compare the models and check the denominators. The reported overall hit rate differs by 0.3 percentage points from a calculation that counts every unmatched reader as a miss.
+- **Sections 8-9** explore fallback scenarios and provide a paired bootstrap function for comparing models once predictions for individual readers are available.
 
 ## Data and scope
 
