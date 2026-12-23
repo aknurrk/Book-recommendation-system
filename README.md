@@ -5,7 +5,9 @@ University of Illinois Urbana-Champaign
 
 [Read the case study](Book_Recommendation_Slides.pdf) or [open the Python notebook](FP_Growth_Analysis.ipynb).
 
-I implemented FP-Growth on five synthetic reader histories and checked the counts against direct enumeration. I then audited published Book-Crossing benchmarks to see how recommendation quality changes with list length and reader coverage.
+If I know a few books someone likes, can I guess another one they’ve read? I tried FP-Growth on five small, made-up reading histories and checked the counts with a separate counting routine.
+
+The chart below uses published Book-Crossing results. I checked the reported numbers and looked at what happens when the rules have no recommendation for a reader.
 
 [![The top-10 hit rate was 19.9% for FP-Growth and 10.0% for random ranking.](top-10-hit-rate.png)](Book_Recommendation_Slides.pdf)
 
