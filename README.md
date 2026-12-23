@@ -5,11 +5,11 @@ University of Illinois Urbana-Champaign
 
 [Read the case study](Book_Recommendation_Slides.pdf) or [open the Python notebook](FP_Growth_Analysis.ipynb).
 
-I used Book-Crossing ratings to answer a question about book discovery. If a reader likes a few books, how often can patterns in other readers’ ratings identify another book they have read?
+I implemented FP-Growth on five synthetic reader histories and checked the counts against direct enumeration. I then audited published Book-Crossing benchmarks to see how recommendation quality changes with list length and reader coverage.
 
-[![The top-10 hit rate was 19.9% for FP-Growth and 10.0% for random ranking.](assets/top-10-hit-rate.png)](Book_Recommendation_Slides.pdf)
+[![The top-10 hit rate was 19.9% for FP-Growth and 10.0% for random ranking.](top-10-hit-rate.png)](Book_Recommendation_Slides.pdf)
 
-## What I found
+## Published benchmark results
 
 FP-Growth had its largest advantage over random ranking at 10 recommendations. Longer lists recovered more hidden books, but random ranking also benefited from the extra slots.
 
